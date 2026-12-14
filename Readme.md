@@ -96,7 +96,7 @@ Your steps should be detailed enough for another person to reproduce the problem
 | -------------------------------- | ----------- |
 | Defect ID                        | DEF-001 |
 | Title                            | Add Booking accepts more than 12 guests without an error |
-| Date Reported                    | December 14, 2026 |
+| Date Reported                    | December 13, 2026 |
 | Reporter                         | Livan |
 | Application or Feature           | North Vacation Booking: Add Booking page (`/bookings/add`, `src/pages/AddBooking.tsx`) |
 | Test Environment                 | Desktop, Google Chrome 158, Node.js 22, app started with `npm run dev` (Vite, http://localhost:5173) and rentals API started with `npx json-server --watch db.json --port 3001` |
